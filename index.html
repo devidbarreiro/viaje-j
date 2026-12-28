@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; connect-src 'self'; frame-src https://www.instagram.com; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Viaje</title>
+<link rel="stylesheet" href="leaflet.css">
+<link rel="stylesheet" href="entrar.css">
+</head>
+<body>
+<form id="entrar">
+<label for="clave">Contraseña</label>
+<input id="clave" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" required autofocus>
+<button>Entrar</button>
+<p id="fallo" role="alert"></p>
+</form>
+<script src="leaflet.js"></script>
+<script type="module" src="entrar.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+#entrar{position:fixed;inset:0;display:grid;align-content:center;justify-content:center;gap:12px;grid-template-columns:min(320px,86vw);font:16px/1.4 -apple-system,"Helvetica Neue",sans-serif;color:#16130f;background:#fff}
+#entrar label{font-size:24px;font-weight:700;letter-spacing:-.02em}
+#entrar input,#entrar button{font:inherit;min-height:48px;border-radius:12px;padding:0 14px;box-sizing:border-box;width:100%}
+#entrar input{border:1px solid #8d867c}
+#entrar button{border:0;background:#16130f;color:#fff;font-weight:700}
+#entrar button:disabled{opacity:.6}
+#fallo{margin:0;min-height:1.4em;color:#b3261e}
